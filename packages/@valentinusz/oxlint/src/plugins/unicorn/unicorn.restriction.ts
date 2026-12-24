@@ -42,11 +42,6 @@ export const unicornRestriction = {
     // Disallow all usage of process.exit().
     // Not useful enough.
 
-    // ✅ unicorn/no-useless-error-capture-stack-trace
-    // Disallows unnecessary Error.captureStackTrace(…) in error constructors.
-    // 🏆 Best practice.
-    'unicorn/no-useless-error-capture-stack-trace': 'error',
-
     // ❌ unicorn/prefer-modern-math-apis
     // Checks for usage of legacy patterns for mathematical operations.
     // Not useful enough.

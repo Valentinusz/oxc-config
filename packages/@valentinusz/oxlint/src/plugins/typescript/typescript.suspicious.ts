@@ -24,6 +24,10 @@ export const typescriptSuspicious = {
     // 🏆 Best practice.
     'typescript/no-extraneous-class': 'error',
 
+    // ❌ typescript/no-non-null-asserted-nullish-coalescing
+    // Disallow non-null assertions in the left operand of a nullish coalescing operator.
+    // ➡️ Handled by typescript/no-non-null-assertion.
+
     // ✅ typescript/no-unnecessary-boolean-literal-compare
     // 💭 Type aware.
     // This rule disallows unnecessary equality comparisons with boolean literals.
@@ -64,6 +68,18 @@ export const typescriptSuspicious = {
     // 🏆 Best practice. Unnecessary type parameters make signatures noisier and harder to understand, and they often
     // hide opportunities to simplify APIs.
     'typescript/no-unnecessary-type-parameters': 'error',
+
+    // ✅ typescript/no-unsafe-class-instance-assignment
+    // 💭 Type aware.
+    // Disallow structurally compatible values where class instances are expected.
+    // 🐛 Bug prevention. Such values can bypass initialization and fail instanceof checks.
+    'typescript/no-unsafe-class-instance-assignment': 'error',
+
+    // ✅ typescript/no-unsafe-enum-assignment
+    // 💭 Type aware.
+    // Disallow values that do not share an enum type where an enum value is expected.
+    // 🐛 Bug prevention. Using underlying values bypasses enum type safety.
+    'typescript/no-unsafe-enum-assignment': 'error',
 
     // ✅ typescript/no-unsafe-enum-comparison
     // 💭 Type aware.

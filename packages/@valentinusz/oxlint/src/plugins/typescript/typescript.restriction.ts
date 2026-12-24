@@ -50,10 +50,6 @@ export const typescriptRestriction = {
     // 🏆 Best practice. Namespaces are an outdated way to organize TypeScript code.
     'typescript/no-namespace': 'error',
 
-    // ❌ typescript/no-non-null-asserted-nullish-coalescing
-    // Disallow non-null assertions in the left operand of a nullish coalescing operator.
-    // ➡️ Handled by typescript/no-non-null-assertion.
-
     // ✅ typescript/no-non-null-assertion
     // Disallow non-null assertions using the `!` postfix operator.
     // 🐛 Bug prevention. `!` is an escape hatch and usually indicates that the code is not fully type-safe.

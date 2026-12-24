@@ -1,6 +1,6 @@
 {
   "name": "@valentinusz/oxlint-config",
-  "version": "1.89.0",
+  "version": "1.99.0",
   "description": "Oxlint configuration",
   "files": [
     "dist"

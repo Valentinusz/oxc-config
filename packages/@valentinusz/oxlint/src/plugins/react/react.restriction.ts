@@ -66,7 +66,7 @@ export const reactRestriction = {
     // 🏆 Best practice.
     // ℹ️ Might need to be tweaked to properly support functions that create component.
     // E.g. Mantine's createPolymorhpicComponent or NiceModal's createModal
-    'react/only-export-components': 'error',
+    'react/only-export-components': ['error', { allowCompoundComponents: true }],
 
     // ✅ react/prefer-function-component
     // Enforces that React components are written as function components instead of class components.

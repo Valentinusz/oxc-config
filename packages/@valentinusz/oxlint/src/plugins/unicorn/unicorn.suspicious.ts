@@ -34,6 +34,11 @@ export const unicornSuspicious = {
     // 🏆 Best practice.
     'unicorn/no-instanceof-builtins': 'error',
 
+    // ✅ unicorn/no-useless-error-capture-stack-trace
+    // Disallows unnecessary Error.captureStackTrace(…) in error constructors.
+    // 🏆 Best practice.
+    'unicorn/no-useless-error-capture-stack-trace': 'error',
+
     // ✅ unicorn/prefer-add-event-listener
     // Enforces the use of .addEventListener() and .removeEventListener() over their on-function counterparts.
     // 🏆 Best practice.
